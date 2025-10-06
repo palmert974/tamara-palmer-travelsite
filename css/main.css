@@ -1,0 +1,179 @@
+.max-width{
+
+    max-width: 1280px;
+
+
+}
+
+
+
+
+.nav{
+display:flex;
+justify-content: space-between;
+width: 100%;
+
+}
+.nav-links{
+
+display: flex;
+
+}
+.nav-title{
+text-decoration: none;
+
+}
+
+.hero-image {
+    width: 100px;;
+    height: ;
+}
+
+.nav-links__section{
+
+        display:flex;
+        justify-content: space-around;
+        align-items: center;
+        list-style-type: none;
+        display:inline-block;
+
+}
+.nav__link-items{
+
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style-type: none;
+    text-decoration: none;
+
+}
+
+button {
+    background-color: #5969d0;
+    border-radius: 100px;
+    color: #ffffff;
+    border: none;
+    padding: 10px 50px;
+    width: 10rem;
+}
+
+button:hover {
+    background-color: #3847a7;
+    cursor: pointer;
+}
+
+.hero-text {
+    text-align: justify;
+    display:flex;
+    flex-direction: column;
+    width: 400px;
+
+
+    
+}
+
+
+.hero__paragraph {
+    font-size: 0.8rem;
+}
+
+
+.hero {
+
+    background-color: #f8f8f8;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+
+
+.hero-heading { 
+    font-size: 3rem;
+    font-weight: bold;
+    color: #335576;
+}
+
+
+
+.recommend {
+    padding: 3%;
+}
+
+.recommend-title {
+    margin-bottom: 4vh;
+    color: #101d42;
+}
+
+.recommend-card {
+    text-align: center;
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.recommend-card__country {
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    border-radius: 5px;    
+    width: 20%;  
+    margin-right: 4%;    
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.2);
+    height: 350px;
+    position: relative;
+}
+
+.recommend-card__country:hover {
+    transition: 0.3s;
+    opacity: 0.4;
+}
+
+.recommend-card__image {
+    height: 100%;
+    width: 100%;
+    border-radius: 5px;
+}
+
+.recommend-card__text {
+    font-size: 1.7rem;
+    color: #ffffff;
+    margin: 25px 10px;
+    position: absolute;
+    bottom: 0;
+    right: 10px;
+}
+
+
+    .recommend-title {
+        font-size: 1.2rem;
+    }
+
+    .recommend-card__country {
+        height: 250px;
+    }
+
+    .recommend-card__text {
+        font-size: 1.2rem;
+    }
+        .recommend__title {
+            font-size: 1rem;
+        }
+    
+        .recommend-card__country {
+            height: 300px;
+            width: 60%;
+            margin-bottom: 20px;
+        }
+    
+        .recommend-card__text {
+            font-size: 1.2rem;
+        }
+    
+    
+        
+        button {
+            padding: 5px 25px;
+        }
+    
+    
+    
